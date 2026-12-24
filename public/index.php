@@ -61,6 +61,7 @@ $basePath = rtrim((string) $context['config']['app']['base_path'], '/');
         defer
     ></script>
     <script src="assets/js/v1-tabs.js?v=20261017-header2" defer></script>
+    <script src="assets/js/doctor-services.js?v=20261222-01" defer></script>
     <script src="assets/js/public-registration-admin.js?v=20261017-header2" defer></script>
     <script src="assets/js/team.js?v=20261017-header2" defer></script>
     <script src="assets/js/header.js?v=20261017-header2" defer></script>
@@ -68,6 +69,7 @@ $basePath = rtrim((string) $context['config']['app']['base_path'], '/');
     <script src="assets/js/help-tips.js?v=20261017-header2" defer></script>
     <script src="assets/js/marki-datepicker.js?v=20261017-header2" defer></script>
     <link rel="stylesheet" href="assets/design-system/marki-theme.css?v=20261017-header2">
+    <link rel="stylesheet" href="assets/css/doctor-services.css?v=20261222-01">
 </head>
 
 <body>

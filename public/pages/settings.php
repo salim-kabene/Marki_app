@@ -134,6 +134,10 @@ function settingsHelp(string $title, string $text): string
   </div>
 
   <?php if ($canManageQr): ?>
+  <?php require __DIR__ . '/partials/doctor-services.php'; ?>
+  <?php endif; ?>
+
+  <?php if ($canManageQr): ?>
   <section id="public-registration-section" class="v1-card qr-admin-card v1-collapsible-section is-collapsed" aria-labelledby="public-registration-title">
     <div class="v1-card__header qr-admin-card__header">
       <div class="v1-section-title">

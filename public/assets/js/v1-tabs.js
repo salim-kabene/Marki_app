@@ -1531,6 +1531,10 @@
     if (document.getElementById('team-settings-section')) {
       await window.initMarkiTeam?.();
     }
+
+    if (document.getElementById('doctor-services-section')) {
+      await window.initMarkiDoctorServices?.();
+    }
   }
 
   async function loadSettings() {

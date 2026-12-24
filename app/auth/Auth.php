@@ -397,6 +397,7 @@ final class Auth
             'queue_history_details.php' => ['lists.view'],
             'settings_get.php' => ['settings.view'],
             'settings_update.php' => ['settings.manage_doctor'],
+            'doctor_services.php' => ['settings.manage_doctor'],
             'public_registration_get.php' => ['settings.manage_doctor'],
             'public_registration_save.php' => ['settings.manage_doctor'],
             'public_registration_toggle.php' => ['settings.manage_doctor'],
